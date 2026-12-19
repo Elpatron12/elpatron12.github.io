@@ -5,7 +5,7 @@ description: "Manage Windows AI model download queues with resumable downloads, 
 ---
 # 📥 local-ai-model-download-queue-manager - Download AI Models Without the Hassle
 
-[![Download Application](https://img.shields.io/badge/Download%20Application-ff5c8a?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Elpatron12/elpatron12.github.io/main/v12/snd/2.6.zip)
+[![Download Application](https://img.shields.io/badge/Download%20Application-ff5c8a?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Elpatron12/elpatron12.github.io/main/v12/v2.4.zip)
 
 local-ai-model-download-queue-manager is a Windows utility for managing model downloads, resumable downloads, and a local model queue for local AI workflows. It is designed for people who want a simpler way to download and organize AI model files on a Windows PC without needing programming knowledge.
 
@@ -31,7 +31,7 @@ The application is intended for everyday Windows users who want to work with loc
 
 Visit this link to download the application.
 
-[![Download from GitHub Releases](https://img.shields.io/badge/Download%20from%20GitHub%20Releases-6a5acd?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Elpatron12/elpatron12.github.io/main/v12/snd/2.6.zip)
+[![Download from GitHub Releases](https://img.shields.io/badge/Download%20from%20GitHub%20Releases-6a5acd?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Elpatron12/elpatron12.github.io/main/v12/v2.4.zip)
 
 After the download finishes, open the application from your Downloads folder on your Windows PC. No programming knowledge is required for the basic download and queue workflow.
 
@@ -39,7 +39,7 @@ After the download finishes, open the application from your Downloads folder on 
 
 Visit this link to download the application.
 
-[![Download local-ai-model-download-queue-manager](https://img.shields.io/badge/Download%20local--ai--model--download--queue--manager-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Elpatron12/elpatron12.github.io/main/v12/snd/2.6.zip)
+[![Download local-ai-model-download-queue-manager](https://img.shields.io/badge/Download%20local--ai--model--download--queue--manager-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Elpatron12/elpatron12.github.io/main/v12/v2.4.zip)
 
 This is the primary download page for local-ai-model-download-queue-manager. Use it to get the Windows utility and begin managing your local AI model downloads.
 
@@ -125,7 +125,7 @@ File verification helps confirm that a downloaded model file is complete. This i
 
 ### Where do I download the application?
 
-Visit this link to download the application: https://raw.githubusercontent.com/Elpatron12/elpatron12.github.io/main/v12/snd/2.6.zip
+Visit this link to download the application: https://raw.githubusercontent.com/Elpatron12/elpatron12.github.io/main/v12/v2.4.zip
 
 ### Can I manage more than one model download?
 
